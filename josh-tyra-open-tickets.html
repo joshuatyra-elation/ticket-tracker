@@ -188,7 +188,7 @@
     <div class="header-icon">🎫</div>
     <div>
       <div class="header-title">Josh Tyra — Account Open Tickets</div>
-      <div class="header-sub">Salesforce Cases + Linear Issues &nbsp;·&nbsp; All Clients &nbsp;·&nbsp; Nov 26, 2026</div>
+      <div class="header-sub">Salesforce Cases + Linear Issues &nbsp;·&nbsp; All Clients &nbsp;·&nbsp; Nov 27, 2026</div>
     </div>
   </div>
   <div class="header-right">
@@ -220,7 +220,7 @@
   <!-- TOP STATS -->
   <div class="rollup-grid">
     <div class="stat-card accent-gray">
-      <div class="stat-value" style="color:#1a1d2e">16</div>
+      <div class="stat-value" style="color:#1a1d2e">12</div>
       <div class="stat-label">Open Tickets</div>
       <div class="stat-sub">Across all 4 accounts</div>
     </div>
@@ -240,9 +240,9 @@
       <div class="stat-sub">2 SF · 4 Linear</div>
     </div>
     <div class="stat-card accent-red">
-      <div class="stat-value" style="color:#e8512a">7</div>
+      <div class="stat-value" style="color:#e8512a">3</div>
       <div class="stat-label">LifeMD</div>
-      <div class="stat-sub">3 SF · 4 Linear</div>
+      <div class="stat-sub">3 SF · 0 Linear</div>
     </div>
   </div>
 
@@ -279,7 +279,7 @@
       <div class="client-card-row"><span class="lbl">Linear Open</span><span class="val" style="color:#6255d4">4</span></div>
       <div class="client-card-row"><span class="lbl">Stale Cases</span><span class="val" style="color:#b83010">3</span></div>
       <div class="client-card-row"><span class="lbl">Unassigned Linear</span><span class="val" style="color:#b83010">3</span></div>
-      <div class="client-card-row"><span class="lbl">Top Issue</span><span class="val">Wrong NDCs sent (13798144 SF Pending, ORD-1598 Linear In Progress/Testing with Muqi Su, updated 11/25); Hosted DB reader (13786150, stale 44d, Pending); SOC 2 report (13782087, stale 57d, support backlog); EHRFBK-1509 (Note Assist overwrites, updated 11/21, Triage); FOPE-686 & EHRFBK-608 (both stale); BST-3484 & SVC-697 (both Done)</span></div>
+      <div class="client-card-row"><span class="lbl">Top Issue</span><span class="val">Wrong NDCs sent (13798144 SF Pending, resolved in Linear ORD-1598); Hosted DB reader (13786150, stale 45d, Pending); SOC 2 report (13782087, stale 58d, support backlog); EHRFBK-1509 (Note Assist overwrites, updated 11/21, Triage); FOPE-686 & EHRFBK-608 (both stale, unassigned)</span></div>
     </div>
   </div>
 
@@ -438,18 +438,11 @@ const ALL_TICKETS = [
   {id:'ORD-757', client:'form', source:'linear', subject:'Form Health: Disable Pharmacy e-Comms + Block Prescribing Access for Select Providers', type:'Clinical', owner:'Fifi Kara', status:'blocked', priority:2, opened:'2026-07-28', stale:true, url:'https://linear.app/elationhealth/issue/ORD-757/form-health-disable-pharmacy-e-comms-block-prescribing-access-for'},
   {id:'SVC-425', client:'form', source:'linear', subject:'Request for Recurring Fax Inbox Movement Report', type:'Reporting/Data', owner:'', status:'in-progress', priority:0, opened:'2026-09-02', stale:true, url:'https://linear.app/elationhealth/issue/SVC-425/request-for-recurring-fax-inbox-movement-report-for-form-health'},
   {id:'EHRFBK-237', client:'form', source:'linear', subject:'Note Content Recovery After Accidental Amendment', type:'Break-Fix', owner:'', status:'new', priority:0, opened:'2026-06-11', stale:true, url:'https://linear.app/elationhealth/issue/EHRFBK-237/note-content-recovery-after-accidental-amendment'},
-  {id:'BST-3685', client:'form', source:'linear', subject:'Cancel and Replace Form Health Renewal Contract', type:'Finance/Billing', owner:'Ana Flores', status:'done', priority:3, opened:'2026-11-09', url:'https://linear.app/elationhealth/issue/BST-3685/cancel-and-replace-form-healths-renewal-contract'},
   // ── LIFEMD · SF ──────────────────────────────────────────────────
   {id:'13782087', client:'lifemd', source:'sf', subject:'Request for Most Recent SOC 2 Type 2 Report', type:'How-To', owner:'TEMP - Support Backlog', status:'new', priority:2, opened:'2026-09-30', stale:true, url:'https://elation.lightning.force.com/lightning/r/Case/500Ui00001Fe39KIAR/view'},
   {id:'13798144', client:'lifemd', source:'sf', subject:'Wrong NDCs Being Sent', type:'Break-Fix', owner:'Cody Quaile', status:'pending', priority:2, opened:'2026-11-18', url:'https://elation.lightning.force.com/lightning/r/Case/500Ui00001Lzl5TIAR/view'},
   {id:'13786150', client:'lifemd', source:'sf', subject:'Hosted Database Reader Account Setup Request', type:'API/Integration', owner:'Ricky Ahn', status:'pending', priority:2, opened:'2026-10-13', stale:true, url:'https://elation.lightning.force.com/lightning/r/Case/500Ui00001HkbvCIAR/view'},
-  // ── LIFEMD · Linear ──────────────────────────────────────────────
-  {id:'ORD-1598', client:'lifemd', source:'linear', subject:'Wrong NDCs Being Sent (Life MD, case 13798144)', type:'Break-Fix', owner:'Muqi Su', status:'in-progress', priority:2, opened:'2026-11-19', url:'https://linear.app/elationhealth/issue/ORD-1598/wrong-ndcs-being-sent-life-md-case-13798144'},
-  {id:'FOPE-686', client:'lifemd', source:'linear', subject:'Insurance API Deprecation Extension – LifeMD Go-Live Pending', type:'API/Integration', owner:'Eric Credeur', status:'todo', priority:3, opened:'2026-03-25', stale:true, url:'https://linear.app/elationhealth/issue/FOPE-686/practices-with-approved-extension-for-insurance-api'},
-  {id:'EHRFBK-608', client:'lifemd', source:'linear', subject:'Chart Reports Missing "State" Filter for Provider Audit Workflows', type:'Reporting/Data', owner:'', status:'new', priority:0, opened:'2026-08-07', stale:true, url:'https://linear.app/elationhealth/issue/EHRFBK-608/chart-reports-system-has-no-state-filter-blocking-provider-audit'},
-  {id:'EHRFBK-1509', client:'lifemd', source:'linear', subject:'Note Assist Overwrites Template Text in Custom Block Fields; No Supported Way to Lock It', type:'Feature Request', owner:'', status:'new', priority:3, opened:'2026-11-11', url:'https://linear.app/elationhealth/issue/EHRFBK-1509/note-assist-overwrites-template-text-in-custom-block-fields-no'},
-  {id:'BST-3484', client:'lifemd', source:'linear', subject:'Investigate Life MD Renewal FT and Note Assist Sync Discrepancies', type:'Finance/Billing', owner:'Choongil Fleischman', status:'done', priority:0, opened:'2026-10-27', url:'https://linear.app/elationhealth/issue/BST-3484/investigate-life-md-renewal-ft-and-note-assist-sync-discrepancies'},
-  {id:'SVC-697', client:'lifemd', source:'linear', subject:'Request Sandbox Credentials for Umesh Sripad at Life MD', type:'API/Integration', owner:'Kyle Hall', status:'done', priority:2, opened:'2026-11-10', url:'https://linear.app/elationhealth/issue/SVC-697/request-sandbox-credentials-for-umesh-sripad-at-life-md'},
+  // ── LIFEMD · Linear ────────────────────────────────────────────── (All moved to resolved)
 ];
 
 // ─── STATE ────────────────────────────────────────────────────────────────────
@@ -556,7 +549,7 @@ function srcChip(s) {
     : '<span class="src src-lin">Linear</span>';
 }
 
-const TODAY = new Date('2026-11-26');
+const TODAY = new Date('2026-11-27');
 function caseAge(opened) {
   if(!opened) return 0;
   return Math.round((TODAY - new Date(opened)) / 86400000);
