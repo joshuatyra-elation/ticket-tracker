@@ -188,7 +188,7 @@
     <div class="header-icon">🎫</div>
     <div>
       <div class="header-title">Josh Tyra — Account Open Tickets</div>
-      <div class="header-sub">Salesforce Cases + Linear Issues &nbsp;·&nbsp; All Clients &nbsp;·&nbsp; Dec 8, 2026</div>
+      <div class="header-sub">Salesforce Cases + Linear Issues &nbsp;·&nbsp; All Clients &nbsp;·&nbsp; Dec 9, 2026</div>
     </div>
   </div>
   <div class="header-right">
@@ -220,14 +220,14 @@
   <!-- TOP STATS -->
   <div class="rollup-grid">
     <div class="stat-card accent-gray">
-      <div class="stat-value" style="color:#1a1d2e">17</div>
+      <div class="stat-value" style="color:#1a1d2e">19</div>
       <div class="stat-label">Open Tickets</div>
       <div class="stat-sub">Across all 4 accounts</div>
     </div>
     <div class="stat-card accent-purple">
-      <div class="stat-value" style="color:#6255d4">5</div>
+      <div class="stat-value" style="color:#6255d4">7</div>
       <div class="stat-label">Allara</div>
-      <div class="stat-sub">0 SF · 5 Linear</div>
+      <div class="stat-sub">1 SF · 6 Linear</div>
     </div>
     <div class="stat-card accent-blue">
       <div class="stat-value" style="color:#1a7fe0">2</div>
@@ -251,11 +251,11 @@
   <div class="client-cards">
     <div class="client-card">
       <div class="client-card-name"><span class="client-dot dot-allara"></span>Allara</div>
-      <div class="client-card-row"><span class="lbl">SF Open</span><span class="val" style="color:#1460b0">0</span></div>
-      <div class="client-card-row"><span class="lbl">Linear Open</span><span class="val" style="color:#6255d4">5</span></div>
+      <div class="client-card-row"><span class="lbl">SF Open</span><span class="val" style="color:#1460b0">1</span></div>
+      <div class="client-card-row"><span class="lbl">Linear Open</span><span class="val" style="color:#6255d4">6</span></div>
       <div class="client-card-row"><span class="lbl">Stale Cases</span><span class="val" style="color:#b83010">2</span></div>
-      <div class="client-card-row"><span class="lbl">Unassigned Linear</span><span class="val" style="color:#b83010">5</span></div>
-      <div class="client-card-row"><span class="lbl">Top Issue</span><span class="val">No open Salesforce cases: the 3 Provider Authentication cases opened 12/2 (13802238, 13802235, 13802240) are now Resolved, as are the earlier auth cases; ePrescribe Compound Medication backlog EXTTV-273/275/276 (created 12/1); EBFBK-240 and ENTFBK-163 stale since July, unassigned</span></div>
+      <div class="client-card-row"><span class="lbl">Unassigned Linear</span><span class="val" style="color:#b83010">6</span></div>
+      <div class="client-card-row"><span class="lbl">Top Issue</span><span class="val">New Labcorp lab-code change case (12/8, Pending - Customer, Kajal Nayyar; new codes not yet orderable); new SVC-798 (Triage, 12/8) for Allara's provider-contacts/patient-associations export for referral reporting (the one-time CSV assessments ACES-2500 Done, SVC-797 Canceled); the Provider Authentication cases (13802238, 13802235, 13802240 and earlier) remain Resolved; ePrescribe Compound Medication backlog EXTTV-273/275/276 (created 12/1); EBFBK-240 and ENTFBK-163 stale since July, unassigned</span></div>
     </div>
     <div class="client-card">
       <div class="client-card-name"><span class="client-dot dot-fsh"></span>First Stop Health</div>
@@ -279,7 +279,7 @@
       <div class="client-card-row"><span class="lbl">Linear Open</span><span class="val" style="color:#6255d4">3</span></div>
       <div class="client-card-row"><span class="lbl">Stale Cases</span><span class="val" style="color:#b83010">3</span></div>
       <div class="client-card-row"><span class="lbl">Unassigned Linear</span><span class="val" style="color:#b83010">2</span></div>
-      <div class="client-card-row"><span class="lbl">Top Issue</span><span class="val">New Provider Authentication Non-Prescribing case 13802780 (12/4, Pending - Customer, Kendall; MD needs prescribing seat type); Wrong NDCs sent (11/18, Pending - Elation, assigned to Cody; Linear ORD-1598 Done 12/3);EPCS hardware token request (13802054) now Resolved; Client ID/Secret rotation resolved 11/30; SOC 2 report (13782087) now Resolved; EHRFBK-1509 (Note Assist overwrites, last updated 11/21, now stale, Triage, unassigned); EHRFBK-608 (Chart Reports State filter, Triage, stale since 9/11, unassigned); FOPE-686 (insurance API extension, stale since 10/8, assigned to Eric)</span></div>
+      <div class="client-card-row"><span class="lbl">Top Issue</span><span class="val">New Provider Authentication Non-Prescribing case 13802780 (12/4, Pending - Customer, Kendall; MD needs prescribing seat type, customer replied 12/4 that corrections were made); Wrong NDCs sent (11/18, Pending - Elation, assigned to Cody; Linear ORD-1598 Done 12/3);EPCS hardware token request (13802054) now Resolved; Client ID/Secret rotation resolved 11/30; SOC 2 report (13782087) now Resolved; EHRFBK-1509 (Note Assist overwrites, last updated 11/21, now stale, Triage, unassigned); EHRFBK-608 (Chart Reports State filter, Triage, stale since 9/11, unassigned); FOPE-686 (insurance API extension, stale since 10/8, assigned to Eric)</span></div>
     </div>
   </div>
 
@@ -426,6 +426,7 @@
 // ─── DATA ────────────────────────────────────────────────────────────────────
 const ALL_TICKETS = [
   // ── ALLARA · SF ──────────────────────────────────────────────────
+  {id:'500Ui00001NvYAUIA3', client:'allara', source:'sf', subject:'Changing codes for Labcorp (new codes not yet orderable in Elation)', type:'Op Support', owner:'Kajal Nayyar', status:'pending', priority:2, opened:'2026-12-08', url:'https://elation.lightning.force.com/lightning/r/Case/500Ui00001NvYAUIA3/view'},
   {id:'500Ui00001NMwAsIAL', client:'allara', source:'sf', subject:'Provider Authentication Non-Prescribing (case 13802238)', type:'Onboarding', owner:'Nancy Blackledge', status:'resolved', priority:2, opened:'2026-12-02', url:'https://elation.lightning.force.com/lightning/r/Case/500Ui00001NMwAsIAL/view'},
   {id:'500Ui00001NMqTfIAL', client:'allara', source:'sf', subject:'Provider Authentication Non-Prescribing (case 13802235)', type:'Onboarding', owner:'Victoria Leaks', status:'resolved', priority:2, opened:'2026-12-02', url:'https://elation.lightning.force.com/lightning/r/Case/500Ui00001NMqTfIAL/view'},
   {id:'500Ui00001NMtXyIAL', client:'allara', source:'sf', subject:'Provider Authentication - Prescribing (case 13802240)', type:'Onboarding', owner:'Dominique Wyatt', status:'resolved', priority:2, opened:'2026-12-02', url:'https://elation.lightning.force.com/lightning/r/Case/500Ui00001NMtXyIAL/view'},
@@ -437,6 +438,7 @@ const ALL_TICKETS = [
   {id:'EXTTV-276', client:'allara', source:'linear', subject:'Decide the rollout plan (CompoundErx flag; Allara is a first customer)', type:'Feature Request', owner:'', status:'backlog', priority:0, opened:'2026-12-01', url:'https://linear.app/elationhealth/issue/EXTTV-276/decide-the-rollout-plan'},
   {id:'ENTFBK-163', client:'allara', source:'linear', subject:'No Self-Service Chart UI Customization & Structured Data Auto-Sync Gaps', type:'Feature Request', owner:'', status:'new', priority:0, opened:'2026-07-31', stale:true, url:'https://linear.app/elationhealth/issue/ENTFBK-163/no-self-service-chart-ui-customization-iframesidebar-and-structured'},
   {id:'EBFBK-240', client:'allara', source:'linear', subject:'Enterprise Ordering Policies & Results Workflow Governance', type:'Feature Request', owner:'', status:'new', priority:0, opened:'2026-07-30', stale:true, url:'https://linear.app/elationhealth/issue/EBFBK-240/enterprise-ordering-policies-and-results-workflow-governance'},
+  {id:'SVC-798', client:'allara', source:'linear', subject:'Export provider contacts and patient associations for referral reporting (Allara inbound-referral reporting)', type:'Reporting/Data', owner:'', status:'new', priority:3, opened:'2026-12-08', url:'https://linear.app/elationhealth/issue/SVC-798/export-provider-contacts-and-patient-associations-for-referral'},
   // ── FSH · Linear ──────────────────────────────────────────────
   {id:'EHRFBK-1093', client:'fsh', source:'linear', subject:'Unable to Document End-of-Visit Values in FSH Portal', type:'API/Integration', owner:'', status:'new', priority:0, opened:'2026-09-17', stale:true, url:'https://linear.app/elationhealth/issue/EHRFBK-1093/unable-to-document-end-of-visit-values-in-fsh-portal'},
   {id:'500Ui00001NlC9gIAF', client:'fsh', source:'sf', subject:'Seat Change Request for First Stop Health (case 13803198)', type:'Finance/Billing', owner:'Queue: Accounts Receivable', status:'new', priority:3, opened:'2026-12-07', url:'https://elation.lightning.force.com/lightning/r/Case/500Ui00001NlC9gIAF/view'},
@@ -565,7 +567,7 @@ function srcChip(s) {
     : '<span class="src src-lin">Linear</span>';
 }
 
-const TODAY = new Date('2026-12-08');
+const TODAY = new Date('2026-12-09');
 function caseAge(opened) {
   if(!opened) return 0;
   return Math.round((TODAY - new Date(opened)) / 86400000);
